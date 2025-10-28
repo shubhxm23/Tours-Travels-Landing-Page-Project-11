@@ -1,0 +1,1107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root{
+    --primary-color:#2655ba;
+    --white-color:#fff;
+    --light-gray-color:#ddd;
+    --blue-color:#0f2454;
+
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "poppins",sans-serif;
+}
+
+html{
+    font-size: 16px;
+}
+
+ /* =========================Utality classes Start===================== */
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    width: 100%;
+    overflow: hidden;
+}
+
+img{
+    display: block;
+    width: 100%;
+    height: 100;
+    object-fit: cover;
+}
+
+a{
+    text-decoration: none;
+}
+
+.heading-normal-txt{
+    font-size: 1rem;
+    letter-spacing: 6px;
+    color: var(--primary-color);
+}
+
+.heading{
+    font-size: 3rem;
+    font-family: "ubuntu";
+    padding-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+.headingspan{
+    color: var(--primary-color);
+}
+
+.secondary-heading{
+    font-size: 2.5rem;
+    font-family:"ubuntu";
+    padding: 1rem 0;
+}
+
+.lead{
+    font-size: 1.1rem;
+    line-height: 2;
+    text-align: justify;
+}
+
+.primary-btn{
+    width: 50%;
+    outline: none;
+    background-color: var(--primary-color);
+    border: none;
+    padding: 0.7rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    color: var(--white-color);
+    cursor: pointer;
+}
+ /* =========================Utality classes Close=======================  */
+ 
+
+
+ /* ===========================Header Start=========================== */
+header{
+    padding: 1rem 0;
+    /* background: var(--primary-color); */
+    position:fixed;
+    top: 0;
+    left: 0;
+    z-index: 6;
+    width: 100%;
+    height: 100;
+    transition: all 0.3s ease-in-out;
+}
+
+header.sticky{
+    background: var(--primary-color); 
+}
+
+.logo img{
+    width: 27%;
+    height: 100%;
+    object-fit: cover;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    list-style-type:none ;
+    display: flex;
+}
+
+nav ul li{
+    margin: 0 0.9rem;
+    position: relative;
+}
+
+nav ul li a{
+    color: var(--white-color);
+    font-size: 1.1rem;
+}
+
+nav ul li::before{
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--white-color);
+    opacity: 0;
+    transition: all 0.3s ease-in;
+
+}
+
+nav ul li:hover::before{
+    opacity: 1;
+    width: 100%;
+}
+
+.btn{
+    font-size: 1.3rem;
+    color: var(--white-color);
+    cursor: pointer;
+    display: none ;
+}
+
+  /* ===========================Header End=========================== */
+
+
+
+  /* =========================Showcase Start====================== */
+main{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+
+}
+
+.swiper{
+    height: 100vh;
+}
+
+.slide-container{
+    width: 100%;
+}
+
+.slide-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.img-overlay{
+    position: absolute;
+    z-index: 5;
+    left: 0;
+    top: 35%;
+    text-align:center;
+    width: 100%;
+    font-family:"ubuntu";
+    transform: translate(-50% -50%);
+}
+
+.img-overlay p{
+      font-size: 1rem;
+      letter-spacing: 8px;
+      color: var(--white-color);
+      animation: animate 4s forwards;
+}
+
+.img-overlay h2{
+    font-size: 5rem;
+    color: var(--white-color);
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    animation: animate 4s forwards;
+    transition: all 0.5s ease-in-out;
+}
+
+.overlay{
+    position: relative;
+}
+
+.overlay::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+}
+
+@keyframes animate {
+    0%{
+        transform: translateX(-50%);
+        opacity: 0;
+    }
+
+    50%{
+        opacity: 0.2;
+    }
+    70%{
+        opacity: 0.5;
+    }
+    70%{
+        opacity: 1;
+        transform: translateX(-0%);
+
+    }
+    
+}
+
+.img-overlay h2 span{
+    color: transparent;
+    -webkit-text-stroke: 1px  var(--white-color);
+}
+
+ 
+ /* =========================Showcase End======================== */
+
+
+ 
+ /* -- =========================Search Location Start====================== --> */
+ #location-search{
+    transform: translateY(-170%);
+ }
+
+ .form-wrapper{
+    background-color: rgba(0,0,0,0.6);
+    padding: 2rem;
+    width: 100%;
+    top: 100%;
+ }
+
+  form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ } 
+
+ .form-control{
+    width: 100%;
+
+ }
+
+ form input, select{
+    padding: 0.6rem;
+    outline: none;
+    font-size: 1.1rem;
+    color: #000;
+    border: 1px solid var(--light-gray-color);
+    margin: 0 0.4rem;
+    border-radius: 4px;
+ }
+
+ /* -- =========================Search Location END====================== -->  */
+
+
+ /* =========================About Start====================== */
+ .about-content-wrapper{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-column-gap: 3rem;
+    margin: 3rem 0;
+ }
+
+ .about-content-wrapper h2 span{
+    color: var(--primary-color);
+    font-family: "ubuntu";
+ }
+
+ .about-content-wrapper ul{
+    list-style: none;
+ }
+
+ .about-content-wrapper ul .icons{
+    display: flex;
+    align-items: center;
+    margin: 1rem 0;
+ }
+
+ .about-content-wrapper ul .icons i {
+    background: var(--primary-color);
+    padding: 0.8rem;
+    border-radius: 50%;
+    color: var(--white-color);
+ }
+
+ .about-content-wrapper ul p{
+    margin-left: 1rem;
+ }
+
+ .agency-right-side .img{
+    position: relative;
+ }
+
+ .agency-right-side .img img{
+    width: 65%;
+    height: 600px;;
+    object-fit: cover;
+    margin: 0 auto;
+    display: block;
+    transition: 0.5s ease-in;
+ }
+
+ .agency-right-side .img::after{
+    content: "";
+    position:absolute;
+    top: 15px;
+    left: 95px;
+    bottom: 0;
+    right: 0;
+    background: var(--primary-color);
+    width: 65%;
+    height: 100%;
+    z-index: -2;
+ }
+
+ .agency-right-side .img img:hover {
+    transform: scale(0.95);
+ }
+ /* =========================About End====================== */
+
+
+ /* =========================Choose place Start======================  */
+ #choose-place {
+    padding: 6rem 0;
+  }
+  
+  .heading span {
+    color: var(--primary-color);
+  }
+  
+  .choose-wrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: stretch;
+    height: 500px;
+  }
+  
+  .img-left-side,
+  .img-right-side {
+    height: 80%;
+  }
+  
+  .lg-img {
+    position: relative;
+    transition: all 0.5s;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+  
+  .lg-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .lg-img:hover::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+  
+  .lg-img:hover {
+    transform: scale(1.02);
+  }
+  
+  .img-content {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    z-index: 2;
+  }
+  
+  .img-content h2 {
+    padding: 0 2rem;
+    color: var(--white-color);
+  }
+  
+  .hidden-content {
+    padding: 0.5rem 2rem;
+    color: var(--white-color);
+    transform: translateY(120%);
+    transition: transform 0.5s ease-in-out;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .lg-img:hover .hidden-content {
+    transform: translateY(0%);
+  }
+  
+  .price-label {
+    background: var(--primary-color);
+    color: var(--white-color);
+    padding: 0.5rem 1rem;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    transform: rotate(0deg);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    z-index: 3;
+  }
+  
+  .row-wise-img {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 2rem;
+  }
+  
+/* =========================Choose place End======================  */
+
+
+/* <!-- =========================Static Counter Numbers Start====================== --> */
+
+#static-counter{
+    padding: 6rem 0;
+    background:url("./img/nikobar.jpg") no-repeat center center/cover;
+    background-attachment:fixed;
+    position:relative;
+
+}
+
+#static-counter::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+.static-wrapper{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 2rem;
+    text-align: center;
+    height: 100%;
+    padding: 2rem 0;
+    /* z-index: 50; */
+
+}
+
+.static-icons{
+    color: var(--white-color);
+    cursor: pointer;
+}
+
+.static-icons i{
+    font-size: 3rem;
+    padding: 2rem;
+    border-radius: 50%;
+    border: 2px solid var(--primary-color);
+    cursor: pointer;
+    transition: all 0.3s ease-in;
+     
+}
+
+.numbers{
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.static-icons i:hover{
+    background: var(--primary-color);
+    border: none;
+    transform: translateY(-20%);
+}
+
+/* <!-- =========================Static Counter Numbers End======================  */
+
+
+/* <!-- =========================Top Destination start====================== --> */
+#top-destination {
+    padding: 6rem 0;
+  }
+  
+  .top-destination-wrapper {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  /* Carousel Card */
+  .carousel {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.4s ease-in-out;
+    height: 300px;
+    width: 260px; /* Adjustable width */
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #000; /* Fallback background */
+  }
+  
+  /* Image */
+  .carousel img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* Hover Overlay (Dark Effect) */
+  .carousel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    transition: background 0.4s ease-in-out;
+    z-index: 1;
+  }
+  
+  .carousel:hover::before {
+    background: rgba(0, 0, 0, 0.4);
+  }
+  
+  /* Hover Zoom Effect */
+  .carousel:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Overlay Text Content */
+  .carousel-img-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 1.5rem;
+    z-index: 2;
+    color: #fff;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-end;
+  }
+  
+  /* Hidden content inside card */
+  .hidden-content-carousel {
+    padding-top: 0.5rem;
+    padding-left: 1.5rem;
+    color: var(--white-color);
+    transform: translateY(120%);
+    transition: transform 0.4s ease-in-out;
+  }
+  
+  .carousel:hover .hidden-content-carousel {
+    transform: translateY(0%);
+  }
+  
+  /* Icon in heading */
+  .carousel-img-overlay i {
+    padding-right: 0.5rem;
+  }
+  
+  /* Discount Label */
+  .price-label {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.85rem;
+    border-radius: 4px;
+    z-index: 3;
+  }
+  
+/* <!-- =========================Top Destination End====================== --> */
+
+
+
+
+/* <!-- =========================Video Background Start====================== --> */
+#costa-victoria {
+  padding: 6rem 0;
+  position: relative;
+}
+
+#costa-victoria video{
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  object-fit: cover;
+  max-height: 650px;
+}
+
+.video-bg{
+  position: relative;
+}
+
+.video-bg::before{
+  content: "";
+  position:absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.video-content{
+  position: absolute;
+  transform: translate(-50%,-50%);
+  top: 50%;
+  left: 50%;
+  width:50%;
+  text-align: center;
+  color: var(--white-color);
+}
+
+.video-content span {
+  font-size: 1.2rem;
+  margin: 0 1.5rem;
+}
+/* <!-- =========================Video Background End====================== --> */
+
+
+
+/* <!-- =========================Travel Countries Start====================== --> */
+#travel-countries{
+  padding: 6rem 0;
+}
+
+.travel-countries-wrapper{
+  display: grid;
+  grid-template-columns: 2fr 3fr; /* List content (2fr) on the left, slider (3fr) on the right */
+  width: 100%;
+  grid-gap: 2rem;
+}
+
+.countries-content {
+  margin-top: 2rem;
+}
+
+.countries-content ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.countries-content ul li {
+  margin: 1.5rem 0;
+}
+
+.countries-content ul li i {
+  margin: 1.5rem 0.5rem;
+}
+
+.sliderr-content-wrapper {  
+  overflow: hidden;
+}
+.slider-content-wrapper {  
+  overflow: hidden;
+}
+
+.sliderr-content-wrapper{
+  height: 82%;
+}
+.carousell{
+  position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.4s ease-in-out;
+    /* height: 300px; */
+    width: 260px; /* Adjustable width */
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+ ; /* Fallback background */
+}
+/* Ensure all images have the same height */
+.carousell img {
+  width: 100%;
+  height:100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Hover Overlay (Dark Effect) */
+.carousell::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  /* height: 80%; */
+  background: transparent;
+  transition: background 0.4s ease-in-out;
+  z-index: 1;
+}
+
+.carousell:hover::before {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Hover Zoom Effect */
+.carousell:hover {
+  transform: scale(1.03);
+}
+
+/* Align image content to the right side */
+.carousell-img-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1.5rem;
+  z-index: 2;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hidden-content-carousell {
+  padding-top: 0.5rem;
+  color: var(--white-color);
+  transform: translateY(120%);
+  transition: transform 0.4s ease-in-out;
+}
+
+.carousell:hover .hidden-content-carousell {
+  transform: translateY(0%);
+}
+
+/* Icon in heading */
+.carousell-img-overlay i {
+  padding-right: 0.5rem;
+}
+
+.hidden-content-carousell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+} 
+
+/* France */
+.france-content{
+  /* margin-top: 8em; */
+  padding-top: 8rem;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  width: 100%;
+  grid-gap: 2rem;
+}
+
+/* <!-- =========================Travel Countries End====================== --> */
+
+
+
+/* <!-- =========================Travel Blog Start====================== --> */
+#travel-blog{
+  background: var(--blue-color);
+  padding: 3rem 0;
+}
+
+.blog h2{
+  color: var(--light-gray-color);
+}
+
+.blog img{
+  width: 90%;
+  height: 550px;
+  object-fit: cover;
+  display: block;
+}
+
+.blog{
+  position: relative;
+}
+
+.blog:hover::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 90%;
+  background: rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.blog-img-overlay{
+  width: 90%;
+}
+
+.blog-img-content{
+  position: absolute;
+  bottom: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  width: 90%;
+  padding: 2rem 1rem;
+  transition: all 0.4s ease-in;
+  transform: translateY(-50%);
+  color: var(--white-color);
+}
+
+.blog:hover .blog-img-content{
+  transform: translateY(0%);
+}
+/* <!-- =========================Travel Blog End====================== --> */
+
+
+
+
+
+/* <!-- =========================Testimonials Start====================== --> */
+#testimonials{
+  padding: 6rem 0;
+  width: 100%;
+  background: url(./img/nikobar.jpg) no-repeat center center/cover;
+  background-attachment: fixed;
+}
+
+#testimonials .heading{
+  color: var(--white-color);
+}
+
+
+.testimonials-wrapper{
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.8);
+  color:var(--white-color);
+  padding: 2rem 6rem;
+}
+
+.testimonials-wrapper i{
+  color: var(--primary-color);
+}
+
+.testimonials-wrapper p{
+  text-align: center;
+}
+
+.test-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.test-img img {
+  width: 150px;
+  height: 150px;
+  border: 3px solid var(--primary-color);
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 1rem 0;
+}
+
+
+.icons{
+  text-align: center;
+}
+.guest{
+  font-size: 0.75rem;
+} 
+
+/* <!-- =========================Testimonials End====================== --> */
+
+
+
+/* <!-- =========================Footer Start====================== --> */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer {
+  padding: 4rem 2rem;
+  background: var(--blue-color);
+  color: var(--white-color);
+}
+
+
+/* Contact Info Section */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  border-bottom: 1px solid var(--light-gray-color);
+  padding-bottom: 2.5rem;
+  justify-content: space-between;
+}
+
+.ft-content {
+  display: flex;
+  align-items: center;
+  flex: 1 1 300px;
+  gap: 1rem;
+}
+
+.icon i {
+  padding: 1rem;
+  font-size: 2rem;
+  background: var(--primary-color);
+  color: var(--white-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content .lead {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+/* Footer Main Grid */
+.footer-wrapper {
+  display: flex;
+  gap: 2rem;
+  margin: 3rem 0;
+  flex-wrap: wrap;
+}
+
+.footer-wrapper .about,
+.footer-wrapper .links,
+.footer-wrapper .subscribe {
+  flex: 1 1 300px;
+}
+
+.footer-wrapper .about img {
+  width: 120px;
+  margin-bottom: 1rem;
+}
+
+.footer-wrapper .about .lead {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-wrapper .links h2 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.footer-wrapper .links ul {
+  list-style: none;
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.footer-wrapper .links ul li {
+  margin: 0.5rem 0;
+}
+
+.footer-wrapper .links ul li a {
+  color: var(--white-color);
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.footer-wrapper .links ul li a:hover {
+  color: var(--primary-color);
+}
+
+.footer-wrapper .subscribe h2 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.footer-wrapper .subscribe .lead {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+footer form {
+  position: relative;
+  margin-top: 1rem;
+}
+
+footer .subscribe input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 30px;
+  border: 1px solid var(--light-gray-color);
+  outline: none;
+  font-size: 0.95rem;
+}
+
+footer .subscribe button {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  padding: 0.5rem 1.2rem;
+  background: var(--primary-color);
+  color: var(--white-color);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+footer .subscribe button:hover {
+  background: #187bcd;
+}
+
+/* Social Icons at Bottom */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  border-top: 1px solid var(--light-gray-color);
+  padding: 1.5rem;
+}
+
+.social-icons i {
+  background: var(--primary-color);
+  color: var(--white-color);
+  padding: 0.6rem;
+  font-size: 1.3rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.social-icons i:hover {
+  transform: scale(1.1);
+}
+
+.img-logo img{
+  margin-left:100px ;
+}
+
+/* Bottom Copyright */
+.footer-bottom {
+  border-top: 1px solid var(--light-gray-color);
+  padding-top: 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--white-color);
+}
+
+.links h2{
+  margin-left: 100px;
+}
+
+.linkss  li a{
+  margin-left: 6.5rem;
+
+}
+/* <!-- =========================Footer End====================== --> */
